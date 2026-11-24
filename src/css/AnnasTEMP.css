@@ -1,10 +1,18 @@
-/*the temp part is no longer true but im not changing it to avoid issues.*/
+/*the temp part of the file name is no longer true but im not changing it to avoid issues.*/
+
+article {
+  background-color: rgba(242, 242, 242, 0.8);
+  margin: 0;
+  padding: 5%;
+}
+
 ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
   background-color: #196516;
   display: flex;
+  align-items: center;
 }
 
 ul li a {
@@ -22,9 +30,14 @@ footer {
   color: rgb(0, 0, 0);
   text-align: center;
   padding: 3px;
-  position: fixed;
   opacity: 0.8;
   left: 0;
   bottom: 0;
   width: 100%;
+}
+
+img {
+  display: flex;
+  padding: 5%;
+  align-items: center;
 }
