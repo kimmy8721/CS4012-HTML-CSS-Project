@@ -28,29 +28,25 @@ ul li a:hover {
 }
 
 p {
-  text-align:center;
+  display: flex;
+  flex-direction: column;
+  text-align:left;
   padding: 20px;
   border-style: groove;
   background-color: #ffffff;
   margin: 50px;
   max-width: 50%;
   max-height: max-content;
-}
 
-ol {
-  text-align:center;
-  padding: 20px;
-  border-style: groove;
-  background-color: #ffffff;
-  margin: 50px;
-  max-width: 50%;
-  max-height: max-content;
 }
 
 img {
+  display: flex;
+  flex-direction: column;
   float: right;
-  width: 700px;
+  width: 30%;
   padding-right: 30px;
+
 }
 
 h1 {
@@ -61,7 +57,32 @@ h1 {
 }
 
 iframe {
-  float: right;
-  padding-right: 30px;
-  margin-right: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content:flex-end;
+  width: 35%;
+  padding: 30px;
+  margin-left: 10%;
+}
+
+.container {
+  justify-content: space-evenly;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: auto;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even){background-color: #f2f2f2}
+
+th {
+  background-color: #8dd17c;
+  color: white;
 }
