@@ -1,5 +1,16 @@
 /*the temp part of the file name is no longer true but im not changing it to avoid issues.*/
 
+body {
+  background-color: #ffffff;
+  margin: 0;
+  padding: 5%;
+}
+
+h1 {
+  color: #196516;
+  text-align: center;
+}
+
 article {
   background-color: rgba(242, 242, 242, 0.8);
   margin: 0;
@@ -36,8 +47,10 @@ footer {
   width: 100%;
 }
 
-img {
-  display: flex;
+scientext {
+  display: block;
+  margin-left: auto;
   padding: 5%;
-  align-items: center;
+  align-content: flex-start;
+  text-align: top;
 }
