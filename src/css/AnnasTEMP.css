@@ -54,3 +54,15 @@ scientext {
   align-content: flex-start;
   text-align: top;
 }
+
+img {
+  display: flex;
+  background-color: var(--background-para);
+  float: center;
+  padding: 2%;
+  margin: 2px;
+  border: 1px;
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
