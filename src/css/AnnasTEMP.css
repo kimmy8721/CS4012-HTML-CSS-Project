@@ -1,5 +1,9 @@
 /*the temp part of the file name is no longer true but im not changing it to avoid issues.*/
 
+::root {
+  --background-para: rgba(242, 242, 242, 0.8);
+}
+
 body {
   background-color: #ffffff;
   margin: 0;
@@ -12,7 +16,7 @@ h1 {
 }
 
 article {
-  background-color: rgba(242, 242, 242, 0.8);
+  background-color: var(--background-para);
   margin: 0;
   padding: 5%;
 }
