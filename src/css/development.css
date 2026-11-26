@@ -104,7 +104,7 @@ img {
 }
 
 .designs {
-  display: inline;
+  display: flex;
 }
 
 .designs img {
