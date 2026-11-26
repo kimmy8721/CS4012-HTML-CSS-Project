@@ -22,7 +22,6 @@
 
 /* elements */
 
-html,
 body {
   text-align: center;
   background-image: linear-gradient(
@@ -30,6 +29,8 @@ body {
     var(--background-color1),
     var(--background-color2)
   );
+  background-size: cover;
+  background-repeat: no-repeat;
   height: 100%;
   padding: 2%;
   margin-left: 5%;
