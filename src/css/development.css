@@ -123,7 +123,7 @@ img {
   border-radius: 10px;
 }
 .help {
-  display: flex;
+  display: inline-block;
   background-color: var(--background-para);
   float: center;
   padding: 2%;
