@@ -9,8 +9,8 @@
 /* define colors */
 
 :root {
-  --background-color1: #d9fecd;
-  --background-color2: #59fc3d;
+  --background-color1: #a3ce9d;
+  --background-color2: #196516;
   --background-articles: #ffedff;
   --title-bg: rgb(255, 220, 125);
   --nav-bg1: #196516;
@@ -25,7 +25,7 @@
 body {
   text-align: center;
   background-image: linear-gradient(
-    to bottom right,
+    to bottom,
     var(--background-color1),
     var(--background-color2)
   );
@@ -94,6 +94,7 @@ h2 {
   border-radius: 5px;
   flex-direction: column;
   background-color: var(--background-articles);
+  width: 28%;
 }
 
 .small-link {
