@@ -10,7 +10,7 @@ img {
 
 /*Table Styling*/
 table, th, td {
-    border: 5px solid rgb(118, 185, 185);
+    border: 2px solid rgb(118, 185, 185);
 }
 
 /*Heading Font Size*/
@@ -95,13 +95,13 @@ iframe {
 .nav
 td {
     text-align: center;
-    padding: 10px;
+    padding: 5px;
 }
 
 
 .nav tb a {
   color: #ffffff;
-  padding: 10px 12px;
+  padding: 5px 5px;
   text-decoration: none;
   display: inline-block;
 }
@@ -118,4 +118,34 @@ table {
 audio {
     display: block;
     margin: auto;
+}
+
+
+/*Margin Stuff*/
+article {
+    margin: 15px;
+}
+h1 {
+    margin: 15px;
+}
+h2 {
+    margin: 15px;
+}
+h3 {
+    margin: 15px;
+}
+h4 {
+    margin: 15px;
+}
+h5 {
+    margin: 15px;
+}
+h6 {
+    margin: 15px;
+}
+p {
+    margin: 15px;
+}
+table {
+    margin: 15px;
 }
