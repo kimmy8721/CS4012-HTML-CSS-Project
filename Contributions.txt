@@ -1,0 +1,8 @@
+CONTRIBUTIONS
+
+CHRIS       |   26422158  |   ./src/html/chrispage.html, ./src/css/chriscss.css     |  17.2% of lines written, innovation officer with introduction of media
+CARA        |   26428024  |   ./src/html/problemsandtargets.html,                   |
+                              ./src/css/problemsandtargets.css                      |  16.3% of lines written, was the main creative force and greatly helped with brainstorming
+ANNA        |   26429861  |   ./src/html/mypagethingy.html, ./src/css/AnnasTEMP.css |  24.3% of lines written, did mainly production management
+CHRISTINE   |   26425556  |   ./src/html/index.html, ./src/html/development.html,   |
+                              ./src/css/index.css, ./src/css/development.css        |  42.1% of lines written, organised meetings and places along with providing a basic framework for CSS and HTML.
