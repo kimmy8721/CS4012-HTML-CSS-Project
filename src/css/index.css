@@ -29,6 +29,8 @@ body {
     var(--background-color1),
     var(--background-color2)
   );
+  height: 100%;
+  background-size: cover;
   padding: 2%;
   margin-left: 5%;
   margin-right: 5%;
