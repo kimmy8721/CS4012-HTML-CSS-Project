@@ -29,13 +29,12 @@ body {
     var(--background-color1),
     var(--background-color2)
   );
+  height: 100vh;
   background-size: cover;
   background-repeat: no-repeat;
-  height: 100%;
   padding: 2%;
   margin-left: 5%;
   margin-right: 5%;
-  appearance: auto;
 }
 
 nav {
